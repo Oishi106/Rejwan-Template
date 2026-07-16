@@ -34,16 +34,29 @@ export default function Certifications() {
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.45, delay: i * 0.07 }}
               whileHover={{ scale: 1.04, rotate: i % 2 === 0 ? 2 : -2 }}
-              className={`neo-card p-6 ${col.shadow} ${col.border}`}
+              className={`neo-card overflow-hidden ${col.shadow} ${col.border}`}
             >
-              <div className="flex items-start justify-between mb-4">
-                <div className={`h-12 w-12 grid place-items-center border-3 ${col.text} border-current rounded-neo`}>
-                  <Award size={24} strokeWidth={2.4} />
+              {c.image && (
+                <div className={`aspect-video w-full overflow-hidden border-b-3 border-current ${col.text}`}>
+                  <img
+                    src={c.image}
+                    alt={c.title}
+                    className="h-full w-full object-cover"
+                    loading="lazy"
+                  />
                 </div>
-                <span className={`font-btn text-sm font-bold ${col.text}`}>{c.year}</span>
+              )}
+
+              <div className="p-6">
+                <div className="flex items-start justify-between mb-4">
+                  <div className={`h-12 w-12 grid place-items-center border-3 ${col.text} border-current rounded-neo`}>
+                    <Award size={24} strokeWidth={2.4} />
+                  </div>
+                  <span className={`font-btn text-sm font-bold ${col.text}`}>{c.year}</span>
+                </div>
+                <h3 className="font-heading font-bold text-lg text-white leading-tight">{c.title}</h3>
+                <p className="mt-1.5 font-body text-text2 text-sm">{c.issuer}</p>
               </div>
-              <h3 className="font-heading font-bold text-lg text-white leading-tight">{c.title}</h3>
-              <p className="mt-1.5 font-body text-text2 text-sm">{c.issuer}</p>
             </motion.div>
           );
         })}

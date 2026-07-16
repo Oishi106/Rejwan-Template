@@ -202,14 +202,49 @@ export const EXPERIENCE: {
 }[] = [];
 
 export const CERTIFICATIONS = [
-  { title: 'Meta Front-End Developer', issuer: 'Coursera · Meta', year: '2024', color: 'accent' },
-  { title: 'AWS Cloud Practitioner', issuer: 'Amazon Web Services', year: '2024', color: 'accent2' },
-  { title: 'JavaScript Algorithms & DS', issuer: 'freeCodeCamp', year: '2023', color: 'highlight' },
-  { title: 'Responsive Web Design', issuer: 'freeCodeCamp', year: '2023', color: 'accent' },
-  { title: 'Node.js & Express', issuer: 'Coursera', year: '2023', color: 'accent2' },
-  { title: 'Supabase Developer', issuer: 'Supabase', year: '2024', color: 'highlight' },
+  {
+    title: 'Meta Front-End Developer',
+    issuer: 'Coursera · Meta',
+    year: '2024',
+    color: 'accent',
+    image: '/certs/meta-frontend.png',
+  },
+  {
+    title: 'AWS Cloud Practitioner',
+    issuer: 'Amazon Web Services',
+    year: '2024',
+    color: 'accent2',
+    image: '/certs/aws-cloud-practitioner.png',
+  },
+  {
+    title: 'JavaScript Algorithms & DS',
+    issuer: 'freeCodeCamp',
+    year: '2023',
+    color: 'highlight',
+    image: '/certs/js-algorithms-ds.png',
+  },
+  {
+    title: 'Responsive Web Design',
+    issuer: 'freeCodeCamp',
+    year: '2023',
+    color: 'accent',
+    image: '/certs/responsive-web-design.png',
+  },
+  {
+    title: 'Node.js & Express',
+    issuer: 'Coursera',
+    year: '2023',
+    color: 'accent2',
+    image: '/certs/nodejs-express.png',
+  },
+  {
+    title: 'Supabase Developer',
+    issuer: 'Supabase',
+    year: '2024',
+    color: 'highlight',
+    image: '/certs/supabase-developer.png',
+  },
 ];
-
 export const ACHIEVEMENTS = [
   { label: 'LeetCode Problems Solved', value: 350, suffix: '+', color: 'accent' },
   { label: 'Hackathon Wins', value: 3, suffix: '', color: 'accent2' },
