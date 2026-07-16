@@ -81,7 +81,7 @@ export default function Footer() {
           className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3"
         >
           <p className="font-body text-xs text-text2">
-            © {new Date().getFullYear()} Alex Carter. All rights reserved.
+            © {new Date().getFullYear()} Blueprint. All rights reserved.
           </p>
           <p className="font-body text-xs text-text2 flex items-center gap-1.5">
             Built with <Heart size={13} className="text-accent2 fill-accent2" /> using React & Tailwind
