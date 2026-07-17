@@ -71,9 +71,9 @@ export default function Hero() {
           </motion.div>
 
           <h1 className="font-heading font-bold text-5xl sm:text-6xl md:text-7xl xl:text-8xl leading-[0.95] tracking-tight text-white">
-            Hi, I'm <span className="text-accent">Alex</span>
+            Hi, I'm <span className="text-accent">MD </span>
             <br />
-            Carter.
+            Rejwan.
           </h1>
 
           <div className="mt-6 h-9 md:h-11 flex items-center">
@@ -138,14 +138,14 @@ export default function Hero() {
             <div className="absolute bottom-8 left-6 h-4 w-4 border-2 border-accent rotate-45" />
 
             <img
-              src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=700"
-              alt="Alex Carter"
+              src="profile.png"
+              alt="MD Rejwan"
               loading="eager"
               className="absolute inset-0 h-full w-full object-cover grayscale-[0.2] contrast-110"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent" />
             <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
-              <span className="font-heading font-bold text-white text-lg">Alex Carter</span>
+              <span className="font-heading font-bold text-white text-lg">MD Rejwan</span>
               <span className="font-btn text-xs text-accent border border-accent/50 rounded px-2 py-0.5">
                 CSE '26
               </span>

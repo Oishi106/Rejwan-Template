@@ -24,22 +24,22 @@ export default function Footer() {
               onClick={scrollToTop}
               className="font-heading font-bold text-3xl text-white tracking-tight"
             >
-              Alex<span className="text-accent">.</span>Carter
+              MD<span className="text-accent">.</span>Rejwan
             </button>
             <p className="mt-3 font-body text-text2 text-sm max-w-xs">
               Computer Science & Engineering student building bold, accessible web experiences.
             </p>
             <div className="mt-5 flex gap-3">
-              <a href={PROFILE.github} target="_blank" rel="noreferrer" className="h-10 w-10 grid place-items-center border-2 border-white/20 rounded-neo hover:border-accent hover:text-accent transition-colors" aria-label="GitHub">
+              <a href="https://github.com/AEGON34" target="_blank" rel="noreferrer" className="h-10 w-10 grid place-items-center border-2 border-white/20 rounded-neo hover:border-accent hover:text-accent transition-colors" aria-label="GitHub">
                 <Github size={18} />
               </a>
-              <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" className="h-10 w-10 grid place-items-center border-2 border-white/20 rounded-neo hover:border-accent2 hover:text-accent2 transition-colors" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/md-rejwan-" target="_blank" rel="noreferrer" className="h-10 w-10 grid place-items-center border-2 border-white/20 rounded-neo hover:border-accent2 hover:text-accent2 transition-colors" aria-label="LinkedIn">
                 <Linkedin size={18} />
               </a>
-              <a href="https://facebook.com/" target="_blank" rel="noreferrer" className="h-10 w-10 grid place-items-center border-2 border-white/20 rounded-neo hover:border-highlight hover:text-highlight transition-colors" aria-label="Facebook">
+              <a href="https://www.facebook.com/md.rejwan.353803" target="_blank" rel="noreferrer" className="h-10 w-10 grid place-items-center border-2 border-white/20 rounded-neo hover:border-highlight hover:text-highlight transition-colors" aria-label="Facebook">
                 <Facebook size={18} />
               </a>
-              <a href={`mailto:${PROFILE.email}`} className="h-10 w-10 grid place-items-center border-2 border-white/20 rounded-neo hover:border-highlight hover:text-highlight transition-colors" aria-label="Email">
+              <a href="mailto:rejwan7010@gmail.com" className="h-10 w-10 grid place-items-center border-2 border-white/20 rounded-neo hover:border-highlight hover:text-highlight transition-colors" aria-label="Email">
                 <Mail size={18} />
               </a>
             </div>
@@ -63,10 +63,10 @@ export default function Footer() {
 
           <div>
             <h4 className="font-heading font-bold text-white mb-4">Get in touch</h4>
-            <a href={`mailto:${PROFILE.email}`} className="font-body text-sm text-text2 hover:text-accent transition-colors block">
-              {PROFILE.email}
+            <a href="mailto:rejwan7010@gmail.com" className="font-body text-sm text-text2 hover:text-accent transition-colors block">
+              rejwan7010@gmail.com
             </a>
-            <p className="mt-2 font-body text-sm text-text2">Open to Summer 2025 internships.</p>
+            <p className="mt-2 font-body text-sm text-text2">Open for internships.</p>
             <div className="mt-4 inline-flex items-center gap-2 font-btn text-xs text-accent border-2 border-accent/40 rounded-full px-3 py-1.5">
               <span className="h-2 w-2 rounded-full bg-accent animate-pulse" />
               Available
@@ -81,7 +81,7 @@ export default function Footer() {
           className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3"
         >
           <p className="font-body text-xs text-text2">
-            © {new Date().getFullYear()} Blueprint. All rights reserved.
+            © {new Date().getFullYear()} MD Rejwan. All rights reserved.
           </p>
           <p className="font-body text-xs text-text2 flex items-center gap-1.5">
             Built with <Heart size={13} className="text-accent2 fill-accent2" /> using React & Tailwind

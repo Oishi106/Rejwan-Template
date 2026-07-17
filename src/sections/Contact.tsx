@@ -58,7 +58,7 @@ export default function Contact() {
           className="md:col-span-2 space-y-4"
         >
           <a
-            href={`mailto:${PROFILE.email}`}
+            href="mailto:rejwan7010@gmail.com"
             className="neo-card p-5 flex items-center gap-4 hover:shadow-neo block"
           >
             <div className="h-11 w-11 grid place-items-center border-3 border-accent text-accent rounded-neo">
@@ -66,27 +66,27 @@ export default function Contact() {
             </div>
             <div>
               <div className="font-btn text-xs text-text2 uppercase tracking-wider">Email</div>
-              <div className="font-heading font-semibold text-white text-sm break-all">{PROFILE.email}</div>
+              <div className="font-heading font-semibold text-white text-sm break-all">rejwan7010@gmail.com</div>
             </div>
           </a>
 
-          <a href={PROFILE.github} target="_blank" rel="noreferrer" className="neo-card p-5 flex items-center gap-4 hover:shadow-neo-pink block">
+          <a href="https://github.com/AEGON34" target="_blank" rel="noreferrer" className="neo-card p-5 flex items-center gap-4 hover:shadow-neo-pink block">
             <div className="h-11 w-11 grid place-items-center border-3 border-accent2 text-accent2 rounded-neo">
               <Github size={20} strokeWidth={2.4} />
             </div>
             <div>
               <div className="font-btn text-xs text-text2 uppercase tracking-wider">GitHub</div>
-              <div className="font-heading font-semibold text-white text-sm">@alex-carter</div>
+              <div className="font-heading font-semibold text-white text-sm">/AEGON34</div>
             </div>
           </a>
 
-          <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" className="neo-card p-5 flex items-center gap-4 hover:shadow-neo-yellow block">
+          <a href="https://www.linkedin.com/in/md-rejwan-" target="_blank" rel="noreferrer" className="neo-card p-5 flex items-center gap-4 hover:shadow-neo-yellow block">
             <div className="h-11 w-11 grid place-items-center border-3 border-highlight text-highlight rounded-neo">
               <Linkedin size={20} strokeWidth={2.4} />
             </div>
             <div>
               <div className="font-btn text-xs text-text2 uppercase tracking-wider">LinkedIn</div>
-              <div className="font-heading font-semibold text-white text-sm">/in/alex-carter</div>
+              <div className="font-heading font-semibold text-white text-sm">/in/md-rejwan-</div>
             </div>
           </a>
         </motion.div>
